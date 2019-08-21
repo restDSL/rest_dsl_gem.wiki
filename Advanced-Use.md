@@ -2,7 +2,7 @@
 
 Internally RestDSL utilizes the rest client gem to make its rest calls and will forward all arguments to it, so if you've created a rest call, any arguments that are available in rest-client will be available on that call.  This means you can do things like
 
-```
+```ruby
 PostManEcho.ping(verify_ssl: false)
 ```
 
