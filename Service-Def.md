@@ -18,7 +18,10 @@ The first argument is the "Rest Method" that is used to make the call, (:get, :p
 The final argument is the url schema for the endpoint.  it supports parameters in the path, defined using symbol substitution.
 
 When you're actually calling your new method, there are a few keyword arguments available that you can leverage.
+
+```ruby
 PostManEcho.post_echo(headers: {}, payload: {}, params: {}, url_args: {}, form_data: {}, text: '')
+```
 ```
 * headers: a hash of header key value pairs.
 * payload: a hash that will be converted to json when sent (default behavior)
