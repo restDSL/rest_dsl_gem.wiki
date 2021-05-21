@@ -12,3 +12,5 @@ With the following directory structure in your project allows for this.
 | |\ test
 | | | rest_dsl.yaml
 ```
+
+Originally discussed in https://github.com/restDSL/rest_dsl_gem/issues/5
