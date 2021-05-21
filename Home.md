@@ -4,3 +4,5 @@ To get started, just add rest_dsl to your gemfile.
 ```
 gem 'rest_dsl'
 ```
+
+see: [Getting Started](Getting-Started)
